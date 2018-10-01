@@ -4,4 +4,7 @@
 
 ### Projects using "No Ideologies" Code of Conduct:
 
-* [Scout-App](https://github.com/scout-app/scout-app)
+**Repo** | Description
+:-- | :--
+[Scout-App](https://github.com/scout-app/scout-app) | Cross-Platform Destkop App for processing Sass to CSS
+[crumpet-engine](https://github.com/plane000/crumpet-engine) | Fully featured 2d game engine made in C++
