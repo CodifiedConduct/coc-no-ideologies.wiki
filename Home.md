@@ -9,3 +9,4 @@
 [Scout-App](https://github.com/scout-app/scout-app) | Cross-Platform Destkop App for processing Sass to CSS
 [crumpet-engine](https://github.com/plane000/crumpet-engine) | Fully featured 2d game engine made in C++
 [XPDA.net](https://github.com/xpdanet/xpdanet.github.io) | Site for Cross-Platform Desktop App (XPDA) developers
+[NW-Utils](https://github.com/nwutils) | A grouping of utilities, librarys, and boilerplates for NW.js
