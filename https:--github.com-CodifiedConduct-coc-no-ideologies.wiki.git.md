@@ -1,0 +1,1 @@
+https://github.com/CodifiedConduct/coc-no-ideologies.wiki.git
